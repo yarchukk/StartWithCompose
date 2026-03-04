@@ -56,7 +56,7 @@ class MainActivity : ComponentActivity() {
                     ){
                             append("K")
                         }
-                        append("etpack ")
+                        append("ulish ")
                         withStyle(
                             style = SpanStyle(
                                 color = Color.Cyan,
@@ -65,7 +65,7 @@ class MainActivity : ComponentActivity() {
                         ){
                             append("S")
                         }
-                        append("ompose ")
+                        append("tandart ")
                     },
                     color= Color.White,
                     fontSize = 30.sp,
