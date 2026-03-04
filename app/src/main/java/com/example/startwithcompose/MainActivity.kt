@@ -54,7 +54,7 @@ class MainActivity : ComponentActivity() {
                                 fontSize = 63.sp
                         )
                     ){
-                            append("J")
+                            append("K")
                         }
                         append("etpack ")
                         withStyle(
@@ -63,7 +63,7 @@ class MainActivity : ComponentActivity() {
                                 fontSize = 63.sp
                             )
                         ){
-                            append("C")
+                            append("S")
                         }
                         append("ompose ")
                     },
